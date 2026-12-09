@@ -19,6 +19,6 @@ embassy-sync = "0.5"
 seq-macro = "0.3"
 
 [dev-dependencies]
-embedded-hal-mock = { git = "https://github.com/asasine/embedded-hal-mock.git", branch = "feat/asasine/async-i2c", features = ["eh1", "embedded-hal-async"] }
+embedded-hal-mock = { version = "0.11", features = ["eh1", "embedded-hal-async"] }
 tokio = { version = "1.37", features = ["full"] }
 critical-section = { version = "1.1", features = ["std"] }
